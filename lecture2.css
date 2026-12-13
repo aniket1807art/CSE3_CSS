@@ -1,0 +1,22 @@
+.outer{
+    border: 2px solid black;
+}
+
+.inner{
+    text-align: center;
+    align-items: center;
+    box-sizing: border-box;
+    background-color: greenyellow;
+    height: 300px;
+    width: 200px;
+    margin: 20px;
+}
+
+.inner1{
+    align-items: center;
+    box-sizing: border-box;
+    background-color: brown;
+    height: 300px;
+    width: 200px;
+    margin: 20px;
+}
